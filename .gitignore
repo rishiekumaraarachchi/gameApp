@@ -1,0 +1,43 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+bin/
+obj/
+
+# Rider
+.idea/
+
+# Visual Studio Code
+.vscode/
+
+# NuGet
+*.nupkg
+.packages
+
+# Logs
+*.log
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Rider and JetBrains
+*.iml
+
+# dotnet tools
+.nuget/
+
+# User-specific files
+*.user
+
+# static web assets cache
+**/staticwebassets.build.json
+
+# local secrets
+secrets.json
+appsettings.Development.json
